@@ -1,0 +1,85 @@
+# Qt
+*.pro.user
+*.pro.user.*
+*.autosave
+
+# Build directories
+build-*/
+Debug/
+Release/
+*.build/
+*.build-Debug/
+*.build-Release/
+
+# Compiled object files
+*.o
+*.obj
+*.patch
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Compiled dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Executables
+*.exe
+*.app
+
+# Qt Creator
+*.autosave
+*.cflags
+*.cxxflags
+*.mflags
+*.config
+*.files
+*.includes
+*.creator
+*.creator.*
+
+# CMake
+CMakeLists.txt.user*
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# Qt
+moc_*
+qrc_*
+ui_*
+*.moc
+*.qm
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Database files (если используешь локальные БД)
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+*~
+*.tmp
+*.temp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Package files
+*.deb
+*.rpm
+*.tar.gz
+*.zip
